@@ -72,7 +72,7 @@ def upload_new_brew_formula(content, version, sha):
         {
             "path": "Formula/macprefs.rb",
             "message": "Updating to version " + version,
-            "committer": {"name": "Clint M", "email": "cmodien@gmail.com"},
+            "committer": {"name": "Clint M", "email": "188043+clintmod@users.noreply.github.com"},
             "content": content,
             "branch": "master",
             "sha": sha,
